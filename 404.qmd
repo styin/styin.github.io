@@ -1,0 +1,13 @@
+---
+title: "Not found"
+pagetitle: "Page not found — Tianci Yin"
+page-layout: full
+---
+
+::: {.not-found}
+<p class="eyebrow">404</p>
+
+# Nothing here.
+
+[RETURN HOME →](index.qmd){.text-link}
+:::

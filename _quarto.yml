@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+
+website:
+  title: "Tianci Yin"
+  site-url: "https://styin.github.io"
+  description: "Research portfolio of Tianci Yin — robot learning and visuotactile perception."
+  navbar:
+    title: "Tianci Yin"
+    pinned: true
+    right:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    left: "© 2026 Tianci Yin"
+    right:
+      - text: ORCID
+        href: "https://orcid.org/0009-0004-6642-3599"
+      - text: LinkedIn
+        href: "https://www.linkedin.com/in/sytianci/"
+      - text: GitHub
+        href: "https://github.com/styin"
+  open-graph: true
+  twitter-card: true
+  search: false
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: false

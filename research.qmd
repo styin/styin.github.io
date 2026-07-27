@@ -1,0 +1,58 @@
+---
+title: "Research"
+pagetitle: "Research — Tianci Yin"
+page-layout: full
+---
+
+::: {.site-shell}
+::: {.page-header}
+# Research
+
+<p>Generalist robot learning and visuotactile perception.</p>
+:::
+
+<div class="accent-line" aria-hidden="true"></div>
+
+::: {.content-section}
+## Focus areas
+
+::: {.research-list}
+::: {.research-item}
+<span class="interest-mark mark-blue" aria-hidden="true"></span>
+
+### Generalist robot learning
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+
+::: {.research-item}
+<span class="interest-mark mark-pink" aria-hidden="true"></span>
+
+### Visuotactile perception
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+
+::: {.research-item}
+<span class="interest-mark mark-orange" aria-hidden="true"></span>
+
+### Embodied systems
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+:::
+:::
+
+::: {.content-section}
+## Affiliation
+
+::: {.note-panel}
+### Mevita Robotics Lab
+
+Department of Electronic and Computer Engineering\
+Hong Kong University of Science and Technology
+
+[Visit the lab](https://mrl.hkust.edu.hk/){.quiet-link}
+:::
+:::
+:::

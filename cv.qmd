@@ -1,0 +1,61 @@
+---
+title: "CV"
+pagetitle: "CV — Tianci Yin"
+page-layout: full
+---
+
+::: {.site-shell}
+::: {.page-header}
+# Curriculum vitae
+
+<p>Tianci Yin · Robotics researcher · Hong Kong</p>
+:::
+
+<div class="accent-line" aria-hidden="true"></div>
+
+::: {.cv-section}
+<div class="cv-heading">Education</div>
+
+::: {.cv-details}
+### MPhil, Electronic & Computer Engineering
+
+Hong Kong University of Science and Technology\
+2025 — present
+
+### BEng
+
+Hong Kong University of Science and Technology
+:::
+:::
+
+::: {.cv-section}
+<div class="cv-heading">Affiliation</div>
+
+::: {.cv-details}
+### Mevita Robotics Lab
+
+MPhil Student · 2025 — present
+:::
+:::
+
+::: {.cv-section}
+<div class="cv-heading">Research</div>
+
+::: {.cv-details}
+- Generalist robot learning
+- Visuotactile perception
+- Embodied sensorimotor systems
+:::
+:::
+
+::: {.cv-section}
+<div class="cv-heading">Profiles</div>
+
+::: {.cv-details .profile-list}
+[ORCID](https://orcid.org/0009-0004-6642-3599)
+[Mevita Robotics Lab](https://mrl.hkust.edu.hk/team/)
+[LinkedIn](https://www.linkedin.com/in/sytianci/)
+[GitHub](https://github.com/styin)
+:::
+:::
+:::

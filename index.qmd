@@ -1,0 +1,86 @@
+---
+title: "Tianci Yin"
+pagetitle: "Tianci Yin — Robotics Researcher"
+page-layout: full
+---
+
+::: {.site-shell}
+::: {.profile}
+::: {.profile-copy}
+<h1 class="profile-name">Sebastian Tianci Yin</h1>
+
+<p class="profile-role">MPhil Researcher at HKUST</p>
+
+<p class="profile-focus">Generalist robot learning · Visuotactile perception</p>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.
+
+::: {.profile-links}
+[ORCID](https://orcid.org/0009-0004-6642-3599)
+[Lab](https://mrl.hkust.edu.hk/team/)
+[LinkedIn](https://www.linkedin.com/in/sytianci/)
+[GitHub](https://github.com/styin)
+:::
+:::
+
+::: {.portrait}
+![](assets/tianci-yin.jpg){fig-alt="Portrait of Tianci Yin"}
+:::
+:::
+
+<div class="accent-line" aria-hidden="true"></div>
+
+::: {.content-section}
+## Research
+
+I work on generalist robot learning and visuotactile perception at the [Mevita Robotics Lab](https://mrl.hkust.edu.hk/).
+
+::: {.interest-list}
+::: {.interest-item}
+<span class="interest-mark mark-blue" aria-hidden="true"></span>
+
+**Generalist robot learning**
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+
+::: {.interest-item}
+<span class="interest-mark mark-pink" aria-hidden="true"></span>
+
+**Visuotactile perception**
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+
+::: {.interest-item}
+<span class="interest-mark mark-orange" aria-hidden="true"></span>
+
+**Embodied systems**
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+:::
+:::
+
+[More about my research](research.qmd){.quiet-link}
+:::
+
+::: {.content-section}
+## Selected publication
+
+::: {.publication-item}
+<div class="publication-date">2026</div>
+
+::: {.publication-body}
+### [Embodied sensorimotor integration for whole-arm tactile sensing and adaptive robotic manipulation](https://doi.org/10.1038/s44460-026-00097-1)
+
+Yifeng Tang, **Tianci Yin**, Tieshan Zhang, Liu Yang, Gen Li, Hao Ren, Zhengrong Ling, Haoxiang Zhao, Ruijia Zhang, and Yajing Shen.
+
+*Nature Sensors*
+
+[Paper](https://doi.org/10.1038/s44460-026-00097-1){.quiet-link}
+·
+[All publications](publications.qmd){.quiet-link}
+:::
+:::
+:::
+:::
