@@ -7,24 +7,23 @@ page-layout: full
 ::: {.site-shell}
 ::: {.profile}
 ::: {.profile-copy}
-<h1 class="profile-name">Sebastian Tianci Yin</h1>
+<h1 class="profile-name"><button class="name-switch" type="button" aria-label="Hi, I’m Tianci! Activate to cycle through my names: Tianci, Sebastian, 印天慈."><span class="greeting-prefix" aria-hidden="true">Hi, I’m</span><span class="name-options" aria-hidden="true"><span class="name-option is-active">Tianci!</span><span class="name-option">Sebastian!</span><span class="name-option" lang="zh-Hant">印天慈!</span></span></button></h1>
 
 <p class="profile-role">MPhil Researcher at HKUST</p>
 
 <p class="profile-focus">Generalist robot learning · Visuotactile perception</p>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.
+I’m an MPhil researcher at HKUST, developing robot learning frameworks that investigate how perceptual information can be used effectively for planning. My previous work focused on visuotactile perception for robotic manipulation. I received my BEng in Computer Engineering from HKUST. I also enjoy tinkering with [virtual agents](https://github.com/styin/kaguya). Physical or virtual, I like hatching agents—and seeing what they get up to.
+
+<p class="contact-email">tyin at connect dot ust dot hk</p>
 
 ::: {.profile-links}
-[ORCID](https://orcid.org/0009-0004-6642-3599)
-[Lab](https://mrl.hkust.edu.hk/team/)
-[LinkedIn](https://www.linkedin.com/in/sytianci/)
-[GitHub](https://github.com/styin)
+{{< include _profile-links.html >}}
 :::
 :::
 
 ::: {.portrait}
-![](assets/tianci-yin.jpg){fig-alt="Portrait of Tianci Yin"}
+![](assets/tianci-linkedin.jpg){fig-alt="Portrait of Tianci Yin" width=400 height=400}
 :::
 :::
 
@@ -41,7 +40,7 @@ I work on generalist robot learning and visuotactile perception at the [Mevita R
 
 **Generalist robot learning**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+I’m drawn to the idea of agents as companions: capable of helping, adapting, and bringing some character to the interaction. My research focuses on a practical part of that vision—how robots can learn to extract and represent task-relevant information from rich sensory observations, and use it to guide planning.
 :::
 
 ::: {.interest-item}
@@ -49,15 +48,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 **Visuotactile perception**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-:::
-
-::: {.interest-item}
-<span class="interest-mark mark-orange" aria-hidden="true"></span>
-
-**Embodied systems**
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1). For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
 :::
 :::
 

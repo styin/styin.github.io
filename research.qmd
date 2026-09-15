@@ -8,7 +8,6 @@ page-layout: full
 ::: {.page-header}
 # Research
 
-<p>Generalist robot learning and visuotactile perception.</p>
 :::
 
 <div class="accent-line" aria-hidden="true"></div>
@@ -22,7 +21,7 @@ page-layout: full
 
 ### Generalist robot learning
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+I’m drawn to the idea of agents as companions: capable of helping, adapting, and bringing some character to the interaction. My research focuses on a practical part of that vision—how robots can learn to extract and represent task-relevant information from rich sensory observations, and use it to guide planning.
 :::
 
 ::: {.research-item}
@@ -30,15 +29,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ### Visuotactile perception
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-:::
-
-::: {.research-item}
-<span class="interest-mark mark-orange" aria-hidden="true"></span>
-
-### Embodied systems
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1). For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
 :::
 :::
 :::

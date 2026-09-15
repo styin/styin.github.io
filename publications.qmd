@@ -9,7 +9,6 @@ bibliography: references.bib
 ::: {.page-header}
 # Publications
 
-<p>Peer-reviewed work and research artifacts.</p>
 :::
 
 <div class="accent-line" aria-hidden="true"></div>

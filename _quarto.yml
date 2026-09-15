@@ -23,12 +23,7 @@ website:
   page-footer:
     left: "© 2026 Tianci Yin"
     right:
-      - text: ORCID
-        href: "https://orcid.org/0009-0004-6642-3599"
-      - text: LinkedIn
-        href: "https://www.linkedin.com/in/sytianci/"
-      - text: GitHub
-        href: "https://github.com/styin"
+      - text: '<span class="social-icons"><a href="https://orcid.org/0009-0004-6642-3599" aria-label="ORCID" title="ORCID"><span class="orcid-mark" aria-hidden="true">iD</span></a><a class="lab-link" href="https://mrl.hkust.edu.hk/team/" aria-label="Mevita Robotics Lab" title="Mevita Robotics Lab"><img src="assets/lab-logo.png" alt="" width="58" height="25"></a><a href="https://www.linkedin.com/in/sytianci/" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://github.com/styin" aria-label="GitHub" title="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></span>'
   open-graph: true
   twitter-card: true
   search: false
@@ -41,3 +36,5 @@ format:
     smooth-scroll: true
     link-external-newwindow: true
     anchor-sections: false
+    include-after-body:
+      - text: '<script src="assets/name-switch.js"></script>'
