@@ -52,7 +52,6 @@ My previous work explored vision-based tactile sensing at both the fingertip and
 :::
 :::
 
-[More about my research](research.qmd){.quiet-link}
 :::
 
 ::: {.content-section}
@@ -69,8 +68,6 @@ Yifeng Tang, **Tianci Yin**, Tieshan Zhang, Liu Yang, Gen Li, Hao Ren, Zhengrong
 *Nature Sensors*
 
 [Paper](https://doi.org/10.1038/s44460-026-00097-1){.quiet-link}
-·
-[All publications](publications.qmd){.quiet-link}
 :::
 :::
 :::
