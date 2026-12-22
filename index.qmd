@@ -9,16 +9,20 @@ page-layout: full
 ::: {.profile-copy}
 <h1 class="profile-name"><button class="name-switch" type="button" aria-label="Hi, I’m Tianci! Activate to cycle through my names: Tianci, Sebastian, 印天慈."><span class="greeting-prefix" aria-hidden="true">Hi, I’m</span><span class="name-options" aria-hidden="true"><span class="name-option is-active">Tianci!</span><span class="name-option">Sebastian!</span><span class="name-option" lang="zh-Hant">印天慈!</span></span></button></h1>
 
-<p class="profile-role">PhD candidate at HKUST</p>
+<p class="profile-role">PhD candidate at The Hong Kong University of Science and Technology&nbsp;(HKUST)</p>
 
-<p class="profile-focus">Generalist robot learning · Visuotactile perception</p>
+<p class="profile-focus">Robot Learning · Physical/Virtual Agents</p>
 
-I’m a PhD candidate at HKUST, developing robot learning frameworks that investigate how perceptual information can be used effectively for planning. My previous work focused on visuotactile perception for robotic manipulation. I received my BEng in Computer Engineering from HKUST. I also enjoy tinkering with [virtual agents](https://github.com/styin/kaguya). Physical or virtual, I like hatching agents—and seeing what they get up to.
+I am a PhD candidate at [HKUST - Mevita Robotics Lab](https://mrl.hkust.edu.hk/), under the supervision of Prof. Yajing Shen.
+
+I study how robots can use sensory information to plan long-horizon manipulation tasks and coordinate low-level control policies to carry out those plans.
+
+My previous work focused on [visuotactile perception for robotic manipulation](https://doi.org/10.1038/s44460-026-00097-1){.hover-link}. I also enjoy tinkering with [interactive AI companions](https://github.com/styin/kaguya){.hover-link}. Physical or virtual—I like hatching agents and seeing what they get up to.
 
 <p class="contact-email">tyin at connect dot ust dot hk</p>
 
 ::: {.profile-links}
-{{< include _profile-links.html >}}
+{{< var profile-links >}}
 :::
 :::
 
@@ -31,8 +35,6 @@ I’m a PhD candidate at HKUST, developing robot learning frameworks that invest
 
 ::: {.content-section}
 ## Research
-
-I work on generalist robot learning and visuotactile perception at the [Mevita Robotics Lab](https://mrl.hkust.edu.hk/).
 
 ::: {.interest-list}
 ::: {.interest-item}
@@ -48,7 +50,7 @@ I’m drawn to the idea of agents as companions: capable of helping, adapting, a
 
 **Visuotactile perception**
 
-My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1). For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
+My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1){.hover-link}. For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
 :::
 :::
 

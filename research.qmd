@@ -29,7 +29,7 @@ I’m drawn to the idea of agents as companions: capable of helping, adapting, a
 
 ### Visuotactile perception
 
-My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1). For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
+My previous work explored vision-based tactile sensing at both the fingertip and [across the arm](https://doi.org/10.1038/s44460-026-00097-1){.hover-link}. For fingertip sensing, we developed a structural-color-based tactile sensor that measures indentation depth across the sensing surface through a direct mechano-optical relationship, rather than reconstructing surface geometry from illumination-dependent image intensities, as in photometric stereo.
 :::
 :::
 :::

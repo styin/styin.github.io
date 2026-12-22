@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="gold" cx="90%" cy="50%" r="82%">
+      <stop stop-color="#ffe976"/>
+      <stop offset=".5" stop-color="#ffd329"/>
+      <stop offset="1" stop-color="#ffbd0b"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#gold)" d="
+    M30.55 1.1a1.5 1.5 0 0 1 2.9 0
+    C37.3 15.6 48.4 26.7 62.9 30.55a1.5 1.5 0 0 1 0 2.9
+    C48.4 37.3 37.3 48.4 33.45 62.9a1.5 1.5 0 0 1-2.9 0
+    C26.7 48.4 15.6 37.3 1.1 33.45a1.5 1.5 0 0 1 0-2.9
+    C15.6 26.7 26.7 15.6 30.55 1.1Z"/>
+</svg>
