@@ -1,0 +1,29 @@
+::: {.publication-item}
+<div class="publication-date">To appear</div>
+
+::: {.publication-body}
+### ColorTac: A Structural-Color Tactile Skin for Force and Contact Morphology Sensing with Physics-Guided Contact Features
+
+G. Li^†^, T. Zhang^†^, H. Ren, Y. Tang, **T. Yin**, H. Zhao, W. Shang, and Y. Shen^\*^.
+
+*Science Advances*
+:::
+:::
+
+::: {.publication-item}
+<div class="publication-date">2026</div>
+
+::: {.publication-body}
+### [Embodied sensorimotor integration for [whole-arm]{.text-nowrap} tactile sensing and adaptive robotic manipulation](https://doi.org/10.1038/s44460-026-00097-1)
+
+Y. Tang, **T. Yin**, T. Zhang, L. Yang, G. Li, H. Ren, Z. Ling, H. Zhao, R. Zhang, and Y. Shen.
+
+*Nature Sensors*
+
+::: {.publication-links}
+[Paper](https://doi.org/10.1038/s44460-026-00097-1){.quiet-link}
+[Research Briefing](https://doi.org/10.1038/s44460-026-00112-5){.quiet-link}
+[MIT Technology Review, China](https://www.mittrchina.com/news/detail/16729){.quiet-link}
+:::
+:::
+:::

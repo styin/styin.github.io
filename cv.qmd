@@ -22,7 +22,7 @@ page-layout: full
 <p class="cv-date">Feb 2025–present</p>
 
 Hong Kong University of Science and Technology\
-Supervisor: Professor Shen Yajing
+Supervisor: Prof. Yajing Shen
 
 ### BEng, Computer Engineering {.cv-entry}
 

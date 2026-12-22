@@ -31,6 +31,7 @@ a:hover {
 .hover-link,
 .publication-body h3 a {
   color: inherit;
+  font-weight: inherit;
 }
 
 .hover-link:hover,
@@ -365,12 +366,23 @@ a:focus-visible {
 
 .publication-body {
   max-width: 720px;
+  text-wrap: pretty;
+}
+
+.publication-body h3 {
+  text-wrap: balance;
 }
 
 .publication-body p {
   color: var(--muted);
   font-size: 0.91rem;
   margin-bottom: 0.5rem;
+}
+
+.publication-links p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
 }
 
 .page-header {

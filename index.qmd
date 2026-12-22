@@ -57,20 +57,8 @@ My previous work explored vision-based tactile sensing at both the fingertip and
 :::
 
 ::: {.content-section}
-## Selected publication
+## Selected publications
 
-::: {.publication-item}
-<div class="publication-date">2026</div>
-
-::: {.publication-body}
-### [Embodied sensorimotor integration for whole-arm tactile sensing and adaptive robotic manipulation](https://doi.org/10.1038/s44460-026-00097-1)
-
-Yifeng Tang, **Tianci Yin**, Tieshan Zhang, Liu Yang, Gen Li, Hao Ren, Zhengrong Ling, Haoxiang Zhao, Ruijia Zhang, and Yajing Shen.
-
-*Nature Sensors*
-
-[Paper](https://doi.org/10.1038/s44460-026-00097-1){.quiet-link}
-:::
-:::
+{{< include _publications.qmd >}}
 :::
 :::
