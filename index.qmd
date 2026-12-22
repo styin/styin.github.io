@@ -1,6 +1,6 @@
 ---
 title: "Tianci Yin"
-pagetitle: "Tianci Yin — Robotics Researcher"
+pagetitle: "Tianci Yin — PhD candidate at HKUST"
 page-layout: full
 ---
 
@@ -9,11 +9,11 @@ page-layout: full
 ::: {.profile-copy}
 <h1 class="profile-name"><button class="name-switch" type="button" aria-label="Hi, I’m Tianci! Activate to cycle through my names: Tianci, Sebastian, 印天慈."><span class="greeting-prefix" aria-hidden="true">Hi, I’m</span><span class="name-options" aria-hidden="true"><span class="name-option is-active">Tianci!</span><span class="name-option">Sebastian!</span><span class="name-option" lang="zh-Hant">印天慈!</span></span></button></h1>
 
-<p class="profile-role">MPhil Researcher at HKUST</p>
+<p class="profile-role">PhD candidate at HKUST</p>
 
 <p class="profile-focus">Generalist robot learning · Visuotactile perception</p>
 
-I’m an MPhil researcher at HKUST, developing robot learning frameworks that investigate how perceptual information can be used effectively for planning. My previous work focused on visuotactile perception for robotic manipulation. I received my BEng in Computer Engineering from HKUST. I also enjoy tinkering with [virtual agents](https://github.com/styin/kaguya). Physical or virtual, I like hatching agents—and seeing what they get up to.
+I’m a PhD candidate at HKUST, developing robot learning frameworks that investigate how perceptual information can be used effectively for planning. My previous work focused on visuotactile perception for robotic manipulation. I received my BEng in Computer Engineering from HKUST. I also enjoy tinkering with [virtual agents](https://github.com/styin/kaguya). Physical or virtual, I like hatching agents—and seeing what they get up to.
 
 <p class="contact-email">tyin at connect dot ust dot hk</p>
 

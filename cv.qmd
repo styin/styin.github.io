@@ -8,7 +8,7 @@ page-layout: full
 ::: {.page-header}
 # Curriculum vitae
 
-<p>Tianci Yin · Robotics researcher · Hong Kong</p>
+<p>Tianci Yin · PhD candidate · Hong Kong</p>
 :::
 
 <div class="accent-line" aria-hidden="true"></div>
@@ -17,10 +17,10 @@ page-layout: full
 <div class="cv-heading">Education</div>
 
 ::: {.cv-details}
-### MPhil, Electronic & Computer Engineering
+### PhD candidate, Electronic & Computer Engineering
 
 Hong Kong University of Science and Technology\
-Feb 2025–present
+Graduate studies since Feb 2025
 
 Supervisor: Professor Shen Yajing, Department of Electronic and Computer Engineering, HKUST
 
