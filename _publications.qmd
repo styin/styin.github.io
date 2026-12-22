@@ -16,7 +16,7 @@ G. Li^†^, T. Zhang^†^, H. Ren, Y. Tang, **T. Yin**, H. Zhao, W. Shang
 ::: {.publication-body}
 ### [Embodied sensorimotor integration for [whole-arm]{.text-nowrap} tactile sensing and adaptive robotic manipulation](https://doi.org/10.1038/s44460-026-00097-1)
 
-Y. Tang, **T. Yin**, T. Zhang, L. Yang, G. Li, H. Ren, Z. Ling, H. Zhao, R. Zhang, and Y. Shen.
+Y. Tang, **T. Yin**, T. Zhang, L. Yang, G. Li, H. Ren, Z. Ling, H. Zhao, R. Zhang, and Y. Shen^\*^.
 
 *Nature Sensors*
 
